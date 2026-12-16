@@ -1,11 +1,11 @@
 package homework.h02;
 
-import homework.h00.Lib;
-
-// advanced
-// https://leetcode.com/problems/divide-two-integers/
+// https://leetcode.com
 public class T2 {
-  static void main() {
-    System.out.println(Lib.message);
+  public static int countOdds(int low, int high) {
+    if (low % 2 != 0 || high % 2 != 0) {
+      return (high - low) / 2 + 1;
+    }
+    return (high - low) / 2;
   }
 }

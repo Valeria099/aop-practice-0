@@ -1,5 +1,8 @@
 package homework.h02;
 
-// base
-// https://leetcode.com/problems/add-binary/
-public class T1 {}
+// https://leetcode.com
+public class T1 {
+  public static boolean isSameAfterReversals(int num) {
+    return num == 0 || num % 10 != 0;
+  }
+}
