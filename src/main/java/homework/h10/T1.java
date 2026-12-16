@@ -1,10 +1,8 @@
-class Solution {
-    public void reverseString(char[] s) {
-        int left = 0, right = s.length - 1;
-        while (left < right) {
-            char temp = s[left];
-            s[left++] = s[right];
-            s[right--] = temp;
-        }
-    }
+package homework.h10;
+
+// https://leetcode.com
+public class T1 {
+  public static char kthCharacter(int k) {
+    return (char) ('a' + Integer.bitCount(k - 1));
+  }
 }
