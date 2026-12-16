@@ -7,32 +7,22 @@ import org.junit.jupiter.api.Test;
 class T1Test {
 
   @Test
-  void addsDigitsForLeetCodeExample() {
-    assertThat(T1.addDigits(38)).isEqualTo(2);
+  void returnsDoubleForOddNumber() {
+    assertThat(T1.smallestEvenMultiple(5)).isEqualTo(10);
   }
 
   @Test
-  void returnsZeroForZero() {
-    assertThat(T1.addDigits(0)).isEqualTo(0);
+  void returnsSameNumberForEvenNumber() {
+    assertThat(T1.smallestEvenMultiple(6)).isEqualTo(6);
   }
 
   @Test
-  void returnsSingleDigitUnchanged() {
-    assertThat(T1.addDigits(5)).isEqualTo(5);
+  void returnsTwoForOne() {
+    assertThat(T1.smallestEvenMultiple(1)).isEqualTo(2);
   }
 
   @Test
-  void reducesNumberWithTwoDigits() {
-    assertThat(T1.addDigits(10)).isEqualTo(1);
-  }
-
-  @Test
-  void reducesLargeNumber() {
-    assertThat(T1.addDigits(999999999)).isEqualTo(9);
-  }
-
-  @Test
-  void repeatedlyReducesDigitSum() {
-    assertThat(T1.addDigits(99)).isEqualTo(9);
+  void worksForLargerOddNumber() {
+    assertThat(T1.smallestEvenMultiple(15)).isEqualTo(30);
   }
 }

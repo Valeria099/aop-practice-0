@@ -1,12 +1,8 @@
 package homework.h01;
 
-import homework.h00.Lib;
-
-// base
-// https://leetcode.com/problems/palindrome-number/
+// https://leetcode.com
 public class T1 {
-  static void main() {
-    System.out.println("homework 1");
-    System.out.println(Lib.message);
+  public static int smallestEvenMultiple(int n) {
+    return (n % 2 == 0) ? n : n * 2;
   }
 }
