@@ -1,15 +1,14 @@
 package homework.h06;
 
-import homework.h00.Lib;
+import java.util.Arrays;
 
-// base
-// https://leetcode.com/problems/reverse-words-in-a-string-iii/
+// https://leetcode.com/problems/valid-anagram/submissions/2188089684
 public class T1 {
-
-  static void main() {
-
-    System.out.println(Lib.message);
-    {
-    }
+  public static boolean isAnagram(String s, String t) {
+    char[] sChars = s.toCharArray();
+    char[] tChars = t.toCharArray();
+    Arrays.sort(sChars);
+    Arrays.sort(tChars);
+    return Arrays.equals(sChars, tChars);
   }
 }
