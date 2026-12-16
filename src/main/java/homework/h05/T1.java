@@ -1,10 +1,11 @@
 package homework.h05;
 
-// base
-// https://leetcode.com/problems/longest-common-prefix/
-public class T1 {
+import java.util.Arrays;
 
-  static void main() {
-    System.out.println("hello world");
+// https://leetcode.com
+public class T1 {
+  public static int maxProductDifference(int[] nums) {
+    Arrays.sort(nums);
+    return (nums[nums.length - 1] * nums[nums.length - 2]) - (nums[0] * nums[1]);
   }
 }
